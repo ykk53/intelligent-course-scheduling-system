@@ -1,0 +1,43 @@
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none
+
+logging:
+  level:
+    root: warn
+    com.icss.backend: info
+
+agent:
+  enabled: ${AGENT_ENABLED:true}
+  provider: ${AGENT_PROVIDER:mock} # mock | openai | zhipu | dify
+  timeout-ms: ${AGENT_TIMEOUT_MS:30000}
+  openai:
+    base-url: ${OPENAI_BASE_URL:https://api.openai.com}
+    api-key: ${OPENAI_API_KEY:}
+    model: ${OPENAI_MODEL:gpt-4.1-mini}
+  zhipu:
+    base-url: ${ZHIPU_BASE_URL:https://open.bigmodel.cn/api/paas/v4}
+    api-key: ${ZHIPU_API_KEY:}
+    model: ${ZHIPU_MODEL:glm-4-flash}
+  dify:
+    base-url: ${DIFY_BASE_URL:http://127.0.0.1}
+    api-key: ${DIFY_API_KEY:}
+    response-mode: ${DIFY_RESPONSE_MODE:blocking}
+    user: ${DIFY_USER:icss-user}
+    app-mode: ${DIFY_APP_MODE:chat} # chat | workflow
+    query-input-key: ${DIFY_QUERY_INPUT_KEY:text}
+    embed-context: ${DIFY_EMBED_CONTEXT:false} # true = legacy: embed history/state into query
+  langchain:
+    base-url: ${LANGCHAIN_BASE_URL:http://127.0.0.1:8000}
+
+auth:
+  jwt:
+    secret: ${JWT_SECRET}
+    expire-minutes: ${JWT_EXPIRE_MINUTES:720}

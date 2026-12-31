@@ -1,0 +1,24 @@
+-- Run with the mysql client from the repository root on a new server or empty database.
+SOURCE database/data.sql;
+SOURCE database/schema_migration_2026_04_29.sql;
+SOURCE database/schema_migration_timefold_2026_05_12.sql;
+SOURCE database/schema_migration_system_settings_2026_10_22.sql;
+SOURCE database/schema_migration_schedule_drafts_2026_10_25.sql;
+SOURCE database/schema_migration_theory_lab_2026_10_25.sql;
+SOURCE database/schema_migration_schedule_change_log_2026_10_26.sql;
+SOURCE database/schema_migration_schedule_draft_delete_2026_10_26.sql;
+SOURCE database/schema_migration_schedule_exclusions_2026_10_26.sql;
+SOURCE database/schema_migration_agent_pending_action_2026_10_27.sql;
+SOURCE database/schema_migration_draft_participation_2026_10_27.sql;
+SOURCE database/schema_migration_semester_settings_2026_10_27.sql;
+SOURCE database/schema_migration_agent_runtime_2026_10_28.sql;
+SOURCE database/schema_migration_course_campus_2026_10_28.sql;
+SOURCE database/schema_migration_schedule_optimization_2026_11_03.sql;
+SOURCE database/schema_migration_special_requirements_2026_11_03.sql;
+SOURCE database/schema_migration_theory_lab_options_2026_11_23.sql;
+SOURCE database/schema_migration_solve_time_2026_11_24.sql;
+SOURCE database/schema_migration_public_course_2026_11_25.sql;
+SOURCE database/schema_migration_task_time_import_2026_11_26.sql;
+SOURCE database/schema_migration_agent_tasks_2026_12_20.sql;
+SOURCE database/schema_migration_agent_operations_2026_12_21.sql;
+SOURCE database/schema_migration_agent_workflows_2026_12_22.sql;

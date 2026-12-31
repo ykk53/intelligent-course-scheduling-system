@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: icss-backend
+  profiles:
+    active: dev
+
+server:
+  port: ${SERVER_PORT:8080}
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+agent:
+  tasks:
+    cluster: ${AGENT_TASKS_CLUSTER:false}
+    library: ${AGENT_TASKS_LIBRARY:false}
+    enabled: ${AGENT_TASKS_ENABLED:false}
+    trial: ${AGENT_TASKS_TRIAL:false}
+    write: ${AGENT_TASKS_WRITE:false}
+  langchain:
+    runtime-protocol: ${AGENT_RUNTIME_PROTOCOL:v2}
+    runtime-build: ${AGENT_RUNTIME_BUILD:agent-v3-facts-20261031}
+    service-key: ${AGENT_RUNTIME_SERVICE_KEY:}
+
+# Opt in only after the matching Java/Python/frontend and explicit SQL migration pass acceptance.
+schedule:
+  requirements:
+    enabled: ${SCHEDULE_REQUIREMENTS_ENABLED:false}
+
+icss:
+  bootstrap:
+    enabled: ${ICSS_BOOTSTRAP_ENABLED:false}
+    username: ${ICSS_BOOTSTRAP_USERNAME:}
+    password: ${ICSS_BOOTSTRAP_PASSWORD:}

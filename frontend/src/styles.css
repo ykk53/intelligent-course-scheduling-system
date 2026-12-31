@@ -1,0 +1,132 @@
+:root {
+  --app-primary: #1f5fbf;
+  --app-primary-soft: #eaf1fb;
+  --app-bg-start: #f4f6fa;
+  --app-bg-end: #eef2f7;
+  --app-text-main: #1e2a3b;
+  --app-text-regular: #44546a;
+  --app-text-secondary: #6a7b92;
+  --app-border: #dbe2ec;
+  --app-lab-bg: #fff8df;
+  --app-lab-hover: #fff1c2;
+  --app-lab-border: #e8d699;
+  --app-lab-text: #71551f;
+  --app-partial-weeks-bg: #ececec;
+  --app-partial-weeks-hover: #dedede;
+  --app-partial-weeks-border: #9ca3af;
+  --app-partial-weeks-text: #374151;
+  --app-card-radius: 10px;
+  --app-card-shadow: 0 4px 14px rgba(31, 50, 84, 0.06);
+  --app-card-border-strong: #cfd9e7;
+  --app-card-bg: rgba(255, 255, 255, 0.96);
+  --app-card-shadow-strong: 0 6px 18px rgba(25, 47, 83, 0.08);
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow: auto;
+}
+
+#app {
+  overflow: visible;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(180deg, var(--app-bg-start) 0%, var(--app-bg-end) 100%);
+  color: var(--app-text-main);
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'Segoe UI', sans-serif;
+  letter-spacing: 0.01em;
+}
+
+.page-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+}
+
+.page-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.u-mt-16 {
+  margin-top: 16px;
+}
+
+.el-card {
+  border: 1px solid var(--app-border) !important;
+  border-radius: var(--app-card-radius) !important;
+  box-shadow: var(--app-card-shadow) !important;
+  background: var(--app-card-bg) !important;
+}
+
+.gov-card {
+  border: 1px solid var(--app-card-border-strong);
+  border-radius: 10px;
+  background: var(--app-card-bg);
+  box-shadow: var(--app-card-shadow-strong);
+}
+
+.gov-card-soft {
+  border: 1px solid var(--app-border);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 4px 12px rgba(16, 42, 82, 0.05);
+}
+
+.el-page-header {
+  border: 1px solid var(--app-card-border-strong);
+  border-radius: 10px;
+  background: var(--app-card-bg);
+  box-shadow: var(--app-card-shadow-strong);
+  padding: 10px 12px;
+}
+
+.el-card__header {
+  font-weight: 600;
+  color: var(--app-text-main);
+}
+
+.el-button {
+  border-radius: 8px;
+}
+
+.el-button--primary {
+  --el-button-bg-color: var(--app-primary);
+  --el-button-border-color: var(--app-primary);
+  --el-button-hover-bg-color: #4d8bff;
+  --el-button-hover-border-color: #4d8bff;
+}
+
+.el-table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.el-table th.el-table__cell {
+  background: #f5f8fc;
+  color: var(--app-text-main);
+}
+
+.workspace-shell {
+  border: 1px solid var(--app-card-border-strong);
+  border-radius: 10px;
+  background: var(--app-card-bg);
+  box-shadow: var(--app-card-shadow-strong);
+}

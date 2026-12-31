@@ -1,0 +1,6 @@
+export * as authApi from './auth.service'
+export * as agentApi from './agent.service'
+export * as courseApi from './course.service'
+export * as teacherApi from './teacher.service'
+export * as scheduleApi from './schedule.service'
+export * as reportApi from './report.service'
